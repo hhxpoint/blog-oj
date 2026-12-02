@@ -215,3 +215,12 @@ curl http://localhost:3000/api/health
 - 博客静态站点：<https://hhxpoint.github.io>
 - 小火苗小程序：[hhxpoint/answer](https://github.com/hhxpoint/answer)
 - 更多项目见 [hhxpoint GitHub](https://github.com/hhxpoint)
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/blog-oj" width="100%"></a>
+
+<sub>64 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
