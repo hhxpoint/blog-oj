@@ -202,6 +202,15 @@ curl http://localhost:3000/api/health
 
 ---
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/blog-oj" width="100%"></a>
+
+<sub>64 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## 版权说明
 
 - **代码**：MIT License（见 [LICENSE](LICENSE)）。
@@ -216,11 +225,3 @@ curl http://localhost:3000/api/health
 - 小火苗小程序：[hhxpoint/answer](https://github.com/hhxpoint/answer)
 - 更多项目见 [hhxpoint GitHub](https://github.com/hhxpoint)
 
-<!-- project-chart:start -->
-
-## Project Composition
-
-<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/blog-oj" width="100%"></a>
-
-<sub>64 files by type · snapshot 2026-12-02</sub>
-<!-- project-chart:end -->
